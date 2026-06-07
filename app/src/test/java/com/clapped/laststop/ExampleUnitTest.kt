@@ -1,4 +1,4 @@
-package com.example.laststop
+package com.clapped.laststop
 
 import org.junit.Test
 

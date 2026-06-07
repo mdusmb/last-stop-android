@@ -1,4 +1,4 @@
-package com.example.laststop.ui.theme
+package com.clapped.laststop.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,11 +1,39 @@
-.DS_Store
-.gradle/
-.idea/
-.kotlin/
+# === Secrets — never commit (repos are public) ===
+/api_key.json
+/local.properties
 local.properties
-build/
-captures/
-.externalNativeBuild/
-.cxx/
-app/build/
+/Last-Stop-Info.plist
+
+# === Dual-repo git directories + wrapper scripts (iOS + Android share this folder) ===
+/.git-ios/
+/.git-android/
+/git-ios
+/git-android
+
+# === macOS ===
+.DS_Store
+
+# === Android / Gradle ===
 *.iml
+.gradle
+/.gradle
+/.kotlin
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+/.idea
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# === Xcode ===
+**/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
